@@ -1934,7 +1934,7 @@
     "@pnpm/network.ca-file" "^1.0.1"
     config-chain "^1.1.11"
 
-"@react-native-picker/picker@^2.13.0":
+"@react-native-picker/picker@^2.13.1":
   version "2.13.4"
   resolved "https://registry.yarnpkg.com/@react-native-picker/picker/-/picker-2.13.4.tgz#68f79af1d82f7a6d569122c3b4814561b16f1170"
   integrity sha512-728Gj1k+Yc36kImrMQtYABAIL3n7wgKTK/E0fl9WYEoS3+w+TBiEcZuR8mtIrYy4iQ/adAdiCtX9v2Bf4JFAhg==
