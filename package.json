@@ -38,7 +38,7 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "@react-native-picker/picker": "^2.13.0"
+    "@react-native-picker/picker": "^2.13.1"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
