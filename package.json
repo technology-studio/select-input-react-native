@@ -41,7 +41,7 @@
     "@react-native-picker/picker": "^2.13.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
+    "@babel/core": "^7.29.16",
     "@babel/preset-env": "^7.29.14",
     "@txo-peer-dep/log": "^4.0.4",
     "@txo/commitlint": "^1.1.7",
